@@ -1,6 +1,6 @@
 # Digimon Rumble Arena for 3DS
 
-> **Version 0.4.** Tested on a New 3DS.
+> **Version 1.0.** Tested on a New 3DS.
 
 The PlayStation game, recompiled to run directly on the New 3DS. It is not an emulator. No recompilation or decompilation of this game was found, so the recompiler and the PlayStation runtime were written for this port.
 
@@ -12,7 +12,7 @@ Donations are very much appreciated, but never required: ☕ [ko-fi.com/mercuryu
 
 ## Download
 
-- [Download 0.4 (.zip)](downloads/DigimonRumbleArena-3DS-v0.4.zip): `.cia` for FBI and `.3dsx` for the Homebrew Launcher.
+- [Download 1.0 (.zip)](downloads/DigimonRumbleArena-3DS-v1.0.zip): `.cia` for FBI and `.3dsx` for the Homebrew Launcher.
 
 **No game data is included.** You need your own copy: Digimon Rumble Arena (USA, SLUS-01404), the `.bin` file, md5 `8fcbdeb16de13f9644dec6c17a94cd3f`. The `.cue` is not needed.
 
@@ -23,8 +23,9 @@ Your New 3DS, New 3DS XL or New 2DS XL needs custom firmware (Luma3DS).
 2. Put your disc image (any file name) in `/3ds/DigimonRumbleArena/` on the SD card.
 3. Install `DigimonRumbleArena.cia` with FBI, or start `DigimonRumbleArena.3dsx` from the Homebrew Launcher.
 
-## New in 0.4
+## New in 1.0
 
+- First full release: the same build as 0.4, with a new version number.
 - More of the 3DS's cores help with drawing, against small frame drops in battles.
 - Since 0.3: digivolving takes about 1.6 seconds instead of 6.3.
 

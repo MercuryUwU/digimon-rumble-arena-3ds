@@ -12,7 +12,7 @@
 #include "hw.h"
 #include "state.h"
 #ifndef VERSION
-#define VERSION "v0.4"
+#define VERSION "v1.0"
 #endif
 #define TITLE "Digimon Rumble Arena"
 #define DIR_BASE "sdmc:/3ds/DigimonRumbleArena"
