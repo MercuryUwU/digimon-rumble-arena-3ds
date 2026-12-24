@@ -4,7 +4,7 @@
 
 The PlayStation game, recompiled to run directly on the New 3DS. It is not an emulator. No recompilation or decompilation of this game was found, so the recompiler and the PlayStation runtime were written for this port.
 
-<img src="images/cover.png" alt="Fan-made box cover" width="420">
+![cover](images/cover.png)
 
 ## Support
 
