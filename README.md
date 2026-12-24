@@ -62,8 +62,6 @@ See [source/BUILD.txt](source/BUILD.txt). It needs your own disc image. Code mad
 - [Final Fantasy (NES)](https://github.com/MercuryUwU/final-fantasy-3ds)
 - [Sonic The Hedgehog (Genesis)](https://github.com/MercuryUwU/sonic-the-hedgehog-3ds)
 - [Sonic The Hedgehog 2 (Genesis)](https://github.com/MercuryUwU/sonic-the-hedgehog-2-3ds)
-- [Metroid Zero Mission (GBA)](https://github.com/MercuryUwU/metroid-zero-mission-3ds)
-- [Metroid Fusion (GBA)](https://github.com/MercuryUwU/metroid-fusion-3ds)
 - **Digimon Rumble Arena (PS1)** ⬅ this repo
 
 ## Credits and licenses
