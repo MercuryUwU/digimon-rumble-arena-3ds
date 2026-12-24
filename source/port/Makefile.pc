@@ -1,0 +1,13 @@
+all: dra_pc
+CC=gcc
+CF=-fno-stack-protector -fno-pie -O1 -g -fno-strict-aliasing -Wall -Wno-misleading-indentation -Wno-unused-function -Wno-unused-label -Wno-parentheses -Wno-dangling-pointer -Wno-unused-but-set-variable -Wno-unused-variable -Isrc -Igen $(X)
+SRC=$(wildcard src/disc.c src/state.c src/boot.c src/main_pc.c) $(wildcard gen/*.c)
+OBJ=$(patsubst %.c,build_pc/%.o,$(SRC))
+CORE=$(patsubst %,build_pc/src/%.o,state_begin hw kernel gte gpu spu cd mdec quick state_end)
+build_pc/core.o: $(CORE)
+	$(CC) -nostdlib -r -o $@ $(CORE)
+dra_pc: $(OBJ) build_pc/core.o
+	$(CC) -no-pie -o $@ $(OBJ) build_pc/core.o -lm
+build_pc/%.o: %.c src/hw.h src/recomp.h
+	@mkdir -p $(dir $@)
+	$(CC) $(CF) -c $< -o $@

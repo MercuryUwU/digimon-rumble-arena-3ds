@@ -1,0 +1,13 @@
+# ARM build of the test harness, run under qemu-arm with an instruction counting plugin
+CC=arm-linux-gnueabihf-gcc
+CF=-marm -march=armv6k -mtune=mpcore -mfpu=vfp -mfloat-abi=hard -fno-stack-protector -fno-pie -O2 -fno-common -fno-strict-aliasing -w -Isrc -Igen -DPROF $(X)
+SRC=src/disc.c src/state.c src/boot.c src/main_pc.c $(wildcard gen/*.c)
+OBJ=$(patsubst %.c,build_arm/%.o,$(SRC))
+CORE=$(patsubst %,build_arm/src/%.o,state_begin hw kernel gte gpu spu cd mdec quick state_end)
+dra_arm: $(OBJ) build_arm/core.o
+	$(CC) -static -no-pie -o $@ $^ -lm
+build_arm/core.o: $(CORE)
+	$(CC) -nostdlib -r -o $@ $(CORE)
+build_arm/%.o: %.c src/hw.h src/recomp.h
+	@mkdir -p $(dir $@)
+	$(CC) $(CF) -c $< -o $@

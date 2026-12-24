@@ -1,0 +1,9 @@
+CC=gcc
+CF=-O1 -g -fno-strict-aliasing -Wall -Wno-misleading-indentation -Wno-unused-function -Wno-unused-label -Wno-parentheses -Wno-dangling-pointer -Wno-unused-but-set-variable -Wno-unused-variable -Isrc -Igen $(X)
+SRC=$(wildcard src/hw.c src/kernel.c src/gte.c src/gpu.c src/spu.c src/cd.c src/mdec.c src/disc.c src/boot.c src/main_pc.c) $(wildcard gen/*.c)
+OBJ=$(patsubst %.c,build_pc/%.o,$(SRC))
+dra_pc: $(OBJ)
+	$(CC) -o $@ $(OBJ) -lm
+build_pc/%.o: %.c src/hw.h src/recomp.h
+	@mkdir -p $(dir $@)
+	$(CC) $(CF) -c $< -o $@
