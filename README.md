@@ -72,6 +72,6 @@ See [source/BUILD.txt](source/BUILD.txt). It needs your own disc image. Code mad
 - [devkitPro](https://github.com/devkitPro), libctru and citro2d
 - Icon and banner: original artwork made for this project
 
-No license has been chosen for the port code yet. Other licenses are in [licenses](licenses).
+License: MIT (see LICENSE). Other licenses are in [licenses](licenses).
 
 Digimon Rumble Arena is a trademark of its owners. This is a free fan project, not made, approved or supported by the game's publishers. Please don't ask for ROMs or share them.
