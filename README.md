@@ -12,7 +12,7 @@ Donations are very much appreciated, but never required: ☕ [ko-fi.com/mercuryu
 
 ## Download
 
-- [Download 1.0 (.zip)](downloads/DigimonRumbleArena-3DS-v1.0.zip): `.cia` for FBI and `.3dsx` for the Homebrew Launcher.
+- [Download 1.0 (.zip)](https://github.com/MercuryUwU/digimon-rumble-arena-3ds/raw/main/downloads/DigimonRumbleArena-3DS-v1.0.zip): `.cia` for FBI and `.3dsx` for the Homebrew Launcher.
 
 **No game data is included.** You need your own copy: Digimon Rumble Arena (USA, SLUS-01404), the `.bin` file, md5 `8fcbdeb16de13f9644dec6c17a94cd3f`. The `.cue` is not needed.
 
